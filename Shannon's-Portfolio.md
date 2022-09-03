@@ -5,3 +5,5 @@ Here is my portfolio
 
 |column 1|column 2|column 3|
 --- | --- | --- 
+
+![Yorkie](https://github.com/kennedyshannon03/shannon-class-practice/blob/main/yorkie.jpeg)
