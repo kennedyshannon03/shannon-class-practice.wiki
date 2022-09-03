@@ -7,3 +7,5 @@ Here is my portfolio
 --- | --- | --- 
 
 ![Yorkie](https://github.com/kennedyshannon03/shannon-class-practice/blob/main/yorkie.jpeg)
+
+[shannonportfoliotest@email.com](mailto:shannonportfoliotest@email.com)
