@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Topic 1](#Shannon's-Portfolio)
+2. [Topic 2](#Topic-2)
+
 # Shannon's Portfolio
 ## Project 1
 Here is my portfolio
