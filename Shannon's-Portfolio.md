@@ -3,4 +3,4 @@
 Here is my portfolio
 
 
-| col 1 | col 2 | col 3|
+|column 1|column 2|column 3|
